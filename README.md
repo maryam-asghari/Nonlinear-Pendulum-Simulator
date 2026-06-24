@@ -43,7 +43,13 @@ Nonlinear-Pendulum-Simulator/
 │   ├── pendulum_example.py
 │   └── energy_convergence.py
 │
-├── figures/     # generated automatically
+├── figures/     # generated automatically 
+│   ├── pendulum_angle.png
+│   ├── pendulum_velocity.png
+│   ├── pendulum_phase_space.png
+│   ├── pendulum_energy.png
+│   ├── pendulum_energy_error.png
+│   └── energy_convergence.png  
 │
 ├── README.md
 └── .gitignore
@@ -94,16 +100,11 @@ $$
 and updates the solution according to
 
 $$
-y_{n+1}
-=
-y_n+
-\frac{h}{6}
-\left(
-k_1+2k_2+2k_3+k_4
-\right).
+y_{n+1}=y_n+\frac{h}{6}\left(k_1+2k_2+2k_3+k_4\right).
 $$
 
-The RK4 method has global accuracy
+The RK4 method is fourth-order accurate, with global truncation error
+
 
 $$
 O(h^4).
@@ -167,7 +168,7 @@ A convergence study is performed for multiple step sizes.
 
 The resulting log-log plot demonstrates the expected high-order accuracy of the RK4 method.
 
-The measured convergence slope is approximately 4, consistent with the fourth-order accuracy of RK4.
+The measured slope is close to 4, consistent with the expected fourth-order convergence of the RK4 method.
 
 
 Generated figure:
