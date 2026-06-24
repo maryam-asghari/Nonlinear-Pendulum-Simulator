@@ -83,7 +83,7 @@ def pendulum(t, y):
 
 def total_energy(theta, omega):
 
-    """
+    r"""
     Compute the dimensionless total energy
     of the nonlinear pendulum.
 
